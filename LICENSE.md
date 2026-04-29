@@ -1,4 +1,4 @@
-
+minecraft rare Scripts offers the most advanced minecraft Script, with auto-collect and instant win. Perfect for dominating any match.
 
 
 
